@@ -1,0 +1,14 @@
+@if (!isAuthorized) {
+   <h1>Por favor inicie sesión</h1>
+   <hr>
+  <button (click)="login()">Login</button>
+}
+
+@if (isAuthorized) {
+  <h1>Bienvenido al sitio Angular con WSO2</h1>
+  <hr>
+  <button (click)="logout()">Logout</button>
+}
+
+
+<router-outlet />
